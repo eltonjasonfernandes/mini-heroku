@@ -22,3 +22,20 @@ A self-hosted mini PaaS inspired by Heroku.
 ## Architecture
 
 API>>RedisQueue>>Worker>>Docker>>k8s
+
+Features:
+
+buildpacks or Dockerfile detection
+deploy button/API
+logs viewer
+autoscaling
+rollback support
+
+Tech:
+
+Docker
+K3s
+FastAPI
+Redis
+Prometheus
+Grafana
