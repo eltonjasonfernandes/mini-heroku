@@ -21,4 +21,4 @@ A self-hosted mini PaaS inspired by Heroku.
 
 ## Architecture
 
-API → Redis Queue → Worker → Docker → Kubernetes
+API>>RedisQueue>>Worker>>Docker>>k8s
